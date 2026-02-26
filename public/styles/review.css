@@ -1,0 +1,9 @@
+
+.review-container {
+  display: block;
+}
+
+.review {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+}
